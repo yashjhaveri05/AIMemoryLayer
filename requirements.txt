@@ -1,0 +1,9 @@
+pymongo
+neo4j
+chromadb
+instructor
+pydantic
+pydantic-settings
+openai
+python-dotenv
+tiktoken
