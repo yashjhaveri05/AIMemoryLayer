@@ -1,6 +1,5 @@
 # User specified
 .venv/
-tests/
 .env
 task.md
 walkthrough.md
